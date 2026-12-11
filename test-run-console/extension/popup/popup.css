@@ -1,0 +1,97 @@
+/* Colours come from ../styles/tokens.css (the console's palette, see DESIGN.md). */
+* { box-sizing: border-box; }
+body { margin: 0; width: 360px; background: var(--surface); color: var(--text); font: 13px/1.45 var(--font); }
+#app { padding: 12px; display: flex; flex-direction: column; gap: 10px; min-height: 120px; }
+.hd { display: flex; align-items: center; gap: 8px; padding-bottom: 8px; border-bottom: 1px solid var(--border); }
+.mk { width: 18px; height: 18px; border-radius: 5px; flex: none; background: linear-gradient(135deg, var(--pass) 0 50%, var(--accent) 50% 100%); }
+.title { font-weight: 650; }
+.grow { flex: 1; min-width: 0; }
+.who { display: inline-flex; align-items: center; gap: 6px; color: var(--muted); font-size: 12px; max-width: 150px; }
+.who span:last-child { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.av { width: 22px; height: 22px; border-radius: 50%; background: var(--accent-weak); color: var(--accent); font-size: 11px; font-weight: 700; display: grid; place-items: center; flex: none; }
+.lb { font-size: 11.5px; color: var(--muted); }
+.muted { color: var(--muted); font-size: 12px; }
+.faint { color: var(--faint); font-size: 12px; }
+.box { border: 1px solid var(--border); border-radius: 8px; padding: 8px 10px; }
+.row { display: flex; align-items: center; gap: 8px; }
+.ellipsis { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+button, input, textarea, select { font: inherit; color: inherit; }
+/* Buttons (DESIGN.md › Buttons): blue outline by default, one blue fill per view. */
+button { border: 1px solid var(--accent); background: var(--surface); color: var(--accent); font-weight: 600; border-radius: 6px; padding: 7px 10px; cursor: pointer; }
+button:hover { background: var(--accent-weak); }
+button:disabled { opacity: .5; cursor: not-allowed; }
+button:disabled:hover { background: var(--surface); }
+button.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-text); font-weight: 600; }
+button.primary:hover { filter: brightness(1.06); background: var(--accent); }
+button.danger-fill { background: var(--fail-fill); border-color: var(--fail-fill); color: var(--on-fail-fill); }
+button.danger-fill:hover { background: var(--fail-fill); filter: brightness(.92); }
+/* Record: red, as in Bug Reporter */
+button.rec { background: var(--fail-fill); border-color: var(--fail-fill); color: var(--on-fail-fill); }
+button.rec:hover { background: var(--fail-fill); filter: brightness(.92); }
+button.rec:disabled:hover { filter: none; }
+/* A small symbol before a button's label (the camera on Screenshot) */
+.btn-icon { width: 16px; height: 16px; vertical-align: -3px; margin-right: 4px; flex: none; }
+button.link { border: none; background: none; padding: 0; color: var(--accent); font-size: 12px; font-weight: 400; }
+button.link:hover { text-decoration: underline; background: none; }
+button.icon { padding: 4px 8px; line-height: 1; }
+input, textarea { width: 100%; border: 1px solid var(--border-strong); border-radius: 6px; padding: 7px 9px; background: var(--surface); }
+input:focus, textarea:focus, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 1px; }
+textarea { resize: vertical; min-height: 44px; }
+.sign-in { padding: 6px 0 2px; }
+.sign-in b { display: block; font-size: 14px; }
+.err { color: var(--fail); font-size: 12px; }
+.center { text-align: center; }
+.scenario { font-weight: 600; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.cap-btns { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; }
+.st { display: grid; grid-template-columns: repeat(auto-fit, minmax(70px, 1fr)); gap: 6px; }
+.st button { font-weight: 600; padding: 7px 4px; border-color: currentColor; }
+.st .pass { color: var(--pass); } .st .fail { color: var(--fail); } .st .other { color: var(--other); }
+.st .on.pass { background: var(--pass-bg); border-color: var(--pass); }
+.st .on.fail { background: var(--fail-bg); border-color: var(--fail); }
+.st .on.other, .st .on.none { background: var(--other-bg); border-color: var(--other); }
+.st .want { outline: 2px dashed currentColor; outline-offset: -4px; }
+.file { display: flex; align-items: center; gap: 8px; padding: 6px 10px; }
+.file .name { flex: 1; min-width: 0; font: 12px var(--mono); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.warn { background: var(--other-bg); color: var(--other); border-radius: 8px; padding: 8px 10px; font-size: 12px; }
+.flash { background: var(--pass-bg); color: var(--pass); border-radius: 8px; padding: 6px 10px; font-size: 12px; }
+.flash.bad { background: var(--fail-bg); color: var(--fail); }
+.foot { display: flex; align-items: center; gap: 8px; border-top: 1px solid var(--border); padding-top: 8px; }
+.pill { display: inline-block; font-size: 11px; font-weight: 600; padding: 1px 7px; border-radius: 999px; background: var(--surface-2); color: var(--muted); }
+.pill.pass { background: var(--pass-bg); color: var(--pass); } .pill.fail { background: var(--fail-bg); color: var(--fail); } .pill.other { background: var(--other-bg); color: var(--other); }
+.loading { padding: 24px 0; text-align: center; color: var(--muted); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+/* While recording: Pause (or Resume) and Stop share the Record button's place, half each */
+.split { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.split button { padding: 7px 4px; font-weight: 600; }
+.split .stop { color: var(--fail); border-color: var(--fail); }
+.split .stop:hover { background: color-mix(in srgb, var(--fail) 8%, var(--surface)); }
+.rec-line { display: flex; align-items: center; gap: 6px; font-size: 12.5px; font-variant-numeric: tabular-nums; }
+.rec-line .dot { width: 9px; height: 9px; border-radius: 50%; background: var(--fail); flex: none; }
+.rec-line .dot.paused { background: var(--other); }
+.ask { font-size: 12.5px; }
+.case-link { color: var(--accent); text-decoration: underline; font-weight: 600; }
+
+/* Find test case (DESIGN.md › Dropdowns): lib/dropdown.js draws the <select> as the console's dropdown.
+   The same rules as Bug Reporter's styles/common.css: 5 one-line rows that scroll, a search box on top. */
+.multi { position: relative; min-width: 0; }
+button.multi-btn { width: 100%; min-height: 30px; display: flex; align-items: center; justify-content: space-between; gap: 8px; text-align: left; color: var(--text); font-weight: 400; padding: 5px 10px; }
+button.multi-btn:hover { background: var(--surface); }
+.multi.open button.multi-btn { outline: 2px solid var(--accent); outline-offset: 1px; }
+button.multi-btn[disabled] { opacity: 1; background: var(--surface-2); border-color: var(--border); color: var(--faint); cursor: not-allowed; }
+button.multi-btn > .grow { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+button.multi-btn > svg { flex: none; color: var(--muted); }
+.dd-ph, button.multi-btn[disabled] .dd-ph { color: var(--faint); }
+.multi-pop { position: absolute; top: calc(100% + 4px); left: 0; right: 0; min-width: 100%; z-index: 40; display: flex; flex-direction: column; gap: 6px; background: var(--surface); border: 1px solid var(--border-strong); border-radius: 8px; padding: 6px; box-shadow: 0 10px 30px rgba(0, 0, 0, .16); }
+.dd-list { display: flex; flex-direction: column; gap: 2px; overflow-y: auto; }
+.dd-list > * { flex: none; }
+input.dd-search { width: 100%; flex: none; }
+button.dd-item { width: 100%; border: none; background: none; color: var(--text); font-weight: 400; display: flex; align-items: baseline; gap: 8px; text-align: left; white-space: normal; padding: 6px 8px; border-radius: 6px; font-size: 13px; line-height: 1.35; }
+button.dd-item:hover, button.dd-item:focus-visible { background: var(--accent-weak); outline: none; }
+button.dd-item.on { background: var(--accent-weak); color: var(--accent); font-weight: 650; }
+.dd-text { flex: 1; min-width: 0; }
+button.dd-item .dd-text { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dd-hint, .dd-side { color: var(--muted); font-size: 12px; font-weight: 400; }
+.dd-side { flex: none; }
+.dd-none { padding: 4px 6px; }
+.dd-group { padding: 6px 8px 2px; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--muted); }

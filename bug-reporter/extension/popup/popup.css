@@ -1,0 +1,84 @@
+body {
+  width: 340px;
+  padding: 12px;
+}
+header {
+  margin-bottom: 10px;
+}
+.block {
+  border-top: 1px solid var(--border);
+  padding: 10px 0;
+}
+.btns {
+  margin-top: 8px;
+}
+.btns button {
+  flex: 1;
+}
+.full {
+  width: 100%;
+  margin: 8px 0 4px;
+}
+.dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--border);
+  flex: none;
+}
+.dot.ok {
+  background: var(--pass);
+}
+.dot.rec {
+  background: var(--fail);
+  animation: blink 1.2s infinite;
+}
+.dot.paused {
+  background: var(--other);
+}
+@keyframes blink {
+  50% {
+    opacity: 0.3;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .dot.rec {
+    animation: none;
+  }
+}
+footer {
+  border-top: 1px solid var(--border);
+  padding-top: 8px;
+}
+/* A finished recording, waiting for a report: one small line, "MP4 · length · size" */
+.clip-line {
+  margin-top: 6px;
+}
+
+#loc.on {
+  background: var(--loc-fill);
+  border-color: var(--loc-fill);
+  color: var(--on-loc-fill);
+  font-weight: 600;
+}
+.loc-info {
+  margin-top: 6px;
+}
+.loc-info .dot {
+  display: inline-block;
+  vertical-align: middle;
+  margin-right: 4px;
+  background: var(--loc);
+}
+.btns.pair {
+  flex-wrap: nowrap;
+}
+.btns.pair button {
+  white-space: normal;
+  padding-left: 8px;
+  padding-right: 8px;
+}
+#loc.on:hover {
+  background: var(--loc-fill);
+  filter: brightness(0.92);
+}
