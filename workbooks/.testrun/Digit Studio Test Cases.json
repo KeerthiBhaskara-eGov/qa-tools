@@ -1,0 +1,481 @@
+{
+  "version": 1,
+  "kinds": {
+    "config": {
+      "global": {
+        "value": {
+          "version": 1,
+          "claude": false,
+          "tabs": {
+            "LoginSignup": {
+              "role": "manual",
+              "headerRow": 2,
+              "columns": {
+                "id": "Test ID",
+                "scenario": "Test Cases/ Scenarios",
+                "subFeature": "Screen"
+              },
+              "fillDown": true,
+              "cycle": "",
+              "release": ""
+            },
+            "Test Case Reports": {
+              "role": "ignore",
+              "headerRow": 1,
+              "columns": {},
+              "fillDown": true,
+              "cycle": "",
+              "release": ""
+            },
+            "Roles": {
+              "role": "manual",
+              "headerRow": 2,
+              "columns": {
+                "id": "Test ID",
+                "scenario": "Test Cases/ Scenarios",
+                "subFeature": "Screen"
+              },
+              "fillDown": true,
+              "cycle": "",
+              "release": ""
+            },
+            "UI component upgrade react 19": {
+              "role": "manual",
+              "headerRow": 2,
+              "columns": {
+                "id": "Test ID",
+                "scenario": "Test Cases/ Scenarios",
+                "subFeature": "Screen"
+              },
+              "fillDown": true,
+              "cycle": "",
+              "release": ""
+            },
+            "Forms Flows": {
+              "role": "manual",
+              "headerRow": 2,
+              "columns": {
+                "id": "Test ID",
+                "scenario": "Test Cases/ Scenarios",
+                "subFeature": "Screen"
+              },
+              "fillDown": true,
+              "cycle": "",
+              "release": ""
+            },
+            "checklist": {
+              "role": "manual",
+              "headerRow": 2,
+              "columns": {
+                "id": "Test ID",
+                "scenario": "Test Cases/ Scenarios",
+                "subFeature": "Screen"
+              },
+              "fillDown": true,
+              "cycle": "",
+              "release": ""
+            },
+            "LandingHome Page": {
+              "role": "manual",
+              "headerRow": 2,
+              "columns": {
+                "id": "Test ID",
+                "scenario": "Test Cases/ Scenarios",
+                "subFeature": "Screen"
+              },
+              "fillDown": true,
+              "cycle": "",
+              "release": ""
+            },
+            "Workflow": {
+              "role": "manual",
+              "headerRow": 2,
+              "columns": {
+                "id": "Test ID",
+                "scenario": "Test Cases/ Scenarios",
+                "subFeature": "Screen"
+              },
+              "fillDown": true,
+              "cycle": "",
+              "release": ""
+            },
+            "ID Gen": {
+              "role": "manual",
+              "headerRow": 2,
+              "columns": {
+                "id": "Test ID",
+                "scenario": "Test Cases/ Scenarios",
+                "subFeature": "Screen"
+              },
+              "fillDown": true,
+              "cycle": "",
+              "release": ""
+            },
+            "Notification": {
+              "role": "manual",
+              "headerRow": 2,
+              "columns": {
+                "id": "Test ID",
+                "scenario": "Test Cases/ Scenarios",
+                "subFeature": "Screen"
+              },
+              "fillDown": true,
+              "cycle": "",
+              "release": ""
+            },
+            "Duplicate": {
+              "role": "manual",
+              "headerRow": 2,
+              "columns": {
+                "id": "Test ID",
+                "scenario": "Test Cases/ Scenarios",
+                "subFeature": "Screen"
+              },
+              "fillDown": true,
+              "cycle": "",
+              "release": ""
+            },
+            "Update & delete API test cases": {
+              "role": "manual",
+              "headerRow": 2,
+              "columns": {
+                "id": "Test ID",
+                "scenario": "Test Cases/ Scenarios",
+                "subFeature": "Screen"
+              },
+              "fillDown": true,
+              "cycle": "",
+              "release": ""
+            },
+            "Configurable Applicant Details": {
+              "role": "manual",
+              "headerRow": 2,
+              "columns": {
+                "id": "Test ID",
+                "scenario": "Test Cases/ Scenarios",
+                "subFeature": "Screen"
+              },
+              "fillDown": true,
+              "cycle": "",
+              "release": ""
+            },
+            "Citizen Interface": {
+              "role": "manual",
+              "headerRow": 2,
+              "columns": {
+                "id": "Test ID",
+                "scenario": "Test Cases/ Scenarios",
+                "subFeature": "Screen"
+              },
+              "fillDown": true,
+              "cycle": "",
+              "release": ""
+            },
+            "configurable Address": {
+              "role": "manual",
+              "headerRow": 2,
+              "columns": {
+                "id": "Test ID",
+                "scenario": "Test Cases/ Scenarios",
+                "subFeature": "Screen"
+              },
+              "fillDown": true,
+              "cycle": "",
+              "release": ""
+            },
+            "configurable Address Details": {
+              "role": "manual",
+              "headerRow": 2,
+              "columns": {
+                "id": "Test ID",
+                "scenario": "Test Cases/ Scenarios",
+                "subFeature": "Screen"
+              },
+              "fillDown": true,
+              "cycle": "",
+              "release": ""
+            },
+            "Dependant Dropdown": {
+              "role": "manual",
+              "headerRow": 2,
+              "columns": {
+                "id": "Test ID",
+                "scenario": "Test Cases/ Scenarios",
+                "subFeature": "Screen"
+              },
+              "fillDown": true,
+              "cycle": "",
+              "release": ""
+            },
+            "Responsive citizen web view": {
+              "role": "manual",
+              "headerRow": 2,
+              "columns": {
+                "id": "Test ID",
+                "scenario": "Test Cases/ Scenarios",
+                "subFeature": "Screen"
+              },
+              "fillDown": true,
+              "cycle": "",
+              "release": ""
+            },
+            "UIUX Revamp": {
+              "role": "manual",
+              "headerRow": 2,
+              "columns": {
+                "id": "Test ID",
+                "scenario": "Test Cases/ Scenarios",
+                "subFeature": "Screen"
+              },
+              "fillDown": true,
+              "cycle": "",
+              "release": ""
+            },
+            "checklist-action level": {
+              "role": "manual",
+              "headerRow": 2,
+              "columns": {
+                "id": "Test ID",
+                "scenario": "Test Cases/ Scenarios",
+                "subFeature": "Screen"
+              },
+              "fillDown": true,
+              "cycle": "",
+              "release": ""
+            },
+            "Inline validation and regex spe": {
+              "role": "manual",
+              "headerRow": 2,
+              "columns": {
+                "id": "Test ID",
+                "scenario": "Test Cases/ Scenarios",
+                "subFeature": "Screen"
+              },
+              "fillDown": true,
+              "cycle": "",
+              "release": ""
+            },
+            "Saving Enhancement": {
+              "role": "manual",
+              "headerRow": 2,
+              "columns": {
+                "id": "Test ID",
+                "scenario": "Test Cases/ Scenarios",
+                "subFeature": "Screen"
+              },
+              "fillDown": true,
+              "cycle": "",
+              "release": ""
+            },
+            "Error Highlighting & Guided Fix": {
+              "role": "manual",
+              "headerRow": 2,
+              "columns": {
+                "id": "Test ID",
+                "scenario": "Test Cases/ Scenarios",
+                "subFeature": "Screen"
+              },
+              "fillDown": true,
+              "cycle": "",
+              "release": ""
+            },
+            "Control application editability": {
+              "role": "manual",
+              "headerRow": 2,
+              "columns": {
+                "id": "Test ID",
+                "scenario": "Test Cases/ Scenarios",
+                "subFeature": "Screen"
+              },
+              "fillDown": true,
+              "cycle": "",
+              "release": ""
+            },
+            "Notification Enhancement": {
+              "role": "manual",
+              "headerRow": 2,
+              "columns": {
+                "id": "Test ID",
+                "scenario": "Test Cases/ Scenarios",
+                "subFeature": "Screen"
+              },
+              "fillDown": true,
+              "cycle": "",
+              "release": ""
+            },
+            "Preview Functionality": {
+              "role": "manual",
+              "headerRow": 2,
+              "columns": {
+                "id": "Test ID",
+                "scenario": "Test Cases/ Scenarios",
+                "subFeature": "Screen"
+              },
+              "fillDown": true,
+              "cycle": "",
+              "release": ""
+            },
+            "Post Publish user journey": {
+              "role": "manual",
+              "headerRow": 2,
+              "columns": {
+                "id": "Test ID",
+                "scenario": "Test Cases/ Scenarios",
+                "subFeature": "Screen"
+              },
+              "fillDown": true,
+              "cycle": "",
+              "release": ""
+            },
+            "Update Published service": {
+              "role": "manual",
+              "headerRow": 2,
+              "columns": {
+                "id": "Test ID",
+                "scenario": "Test Cases/ Scenarios",
+                "subFeature": "Screen"
+              },
+              "fillDown": true,
+              "cycle": "",
+              "release": ""
+            },
+            "Payment flow": {
+              "role": "manual",
+              "headerRow": 2,
+              "columns": {
+                "id": "Test ID",
+                "scenario": "Test Cases/ Scenarios",
+                "subFeature": "Screen"
+              },
+              "fillDown": true,
+              "cycle": "",
+              "release": ""
+            },
+            "PDF": {
+              "role": "manual",
+              "headerRow": 2,
+              "columns": {
+                "id": "Test ID",
+                "scenario": "Test Cases/ Scenarios",
+                "subFeature": "Screen"
+              },
+              "fillDown": true,
+              "cycle": "",
+              "release": ""
+            },
+            "Branding and Theme": {
+              "role": "manual",
+              "headerRow": 2,
+              "columns": {
+                "id": "Test ID",
+                "scenario": "Test Cases/ Scenarios",
+                "subFeature": "Screen"
+              },
+              "fillDown": true,
+              "cycle": "",
+              "release": ""
+            },
+            "Dashboard": {
+              "role": "manual",
+              "headerRow": 2,
+              "columns": {
+                "id": "Test ID",
+                "scenario": "Test Cases/ Scenarios",
+                "subFeature": "Screen"
+              },
+              "fillDown": true,
+              "cycle": "",
+              "release": ""
+            },
+            "MultiModule": {
+              "role": "manual",
+              "headerRow": 2,
+              "columns": {
+                "id": "Test ID",
+                "scenario": "Test Cases/ Scenarios",
+                "subFeature": "Screen"
+              },
+              "fillDown": true,
+              "cycle": "",
+              "release": ""
+            },
+            "Citizen Service Catalogue & Ser": {
+              "role": "manual",
+              "headerRow": 2,
+              "columns": {
+                "id": "Test ID",
+                "scenario": "Test Cases/ Scenarios",
+                "subFeature": "Screen"
+              },
+              "fillDown": true,
+              "cycle": "",
+              "release": ""
+            },
+            "Template": {
+              "role": "manual",
+              "headerRow": 2,
+              "columns": {
+                "id": "Test ID",
+                "scenario": "Test Cases/ Scenarios",
+                "subFeature": "Screen"
+              },
+              "fillDown": true,
+              "cycle": "",
+              "release": ""
+            },
+            "Import": {
+              "role": "manual",
+              "headerRow": 2,
+              "columns": {
+                "id": "Test ID",
+                "scenario": "Test Cases/ Scenarios",
+                "subFeature": "Screen"
+              },
+              "fillDown": true,
+              "cycle": "",
+              "release": ""
+            },
+            "Multi Module Enhancement": {
+              "role": "manual",
+              "headerRow": 2,
+              "columns": {
+                "id": "Test ID",
+                "scenario": "Test Cases/ Scenarios",
+                "subFeature": "Screen"
+              },
+              "fillDown": true,
+              "cycle": "",
+              "release": ""
+            },
+            "Performance Optimization": {
+              "role": "manual",
+              "headerRow": 2,
+              "columns": {
+                "id": "Test ID",
+                "scenario": "Test Cases/ Scenarios",
+                "subFeature": "Screen"
+              },
+              "fillDown": true,
+              "cycle": "",
+              "release": ""
+            },
+            "UI component upgrade": {
+              "role": "manual",
+              "headerRow": 2,
+              "columns": {
+                "id": "Test ID",
+                "scenario": "Test Cases/ Scenarios",
+                "subFeature": "Screen"
+              },
+              "fillDown": true,
+              "cycle": "",
+              "release": ""
+            }
+          }
+        },
+        "updated": "2026-12-10 16:25",
+        "by": "Keerthi Bhaskara"
+      }
+    }
+  }
+}
